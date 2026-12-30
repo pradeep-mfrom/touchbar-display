@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=TouchBar Controls
+Comment=On-screen controls for X11
+Exec=touchbar-controls
+Icon=touchbar-controls
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+StartupWMClass=touchbar-controls

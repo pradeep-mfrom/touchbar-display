@@ -1,0 +1,8 @@
+.DS_Store
+**/.DS_Store
+build/
+**/build/
+toolchains/
+**/toolchains/
+*.res
+*.o
